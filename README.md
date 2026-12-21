@@ -87,3 +87,22 @@ python3 tools/trace_silhouette.py art/runner-silhouette-source.png assets/runner
 # 아이콘·카톡 미리보기 (Playwright)
 node tools/render_icons.cjs
 ```
+
+## 청장년부 연간 계획 (plan.html)
+
+- 조회: https://hyukdani90-ux.github.io/seum-calendar/plan.html (카톡 공유용)
+- 관리자: https://hyukdani90-ux.github.io/seum-calendar/plan-admin.html (비밀번호 필요)
+
+신앙점검표와 **별도의** 구글 시트 '청장년부 연간계획'과 Apps Script(`apps-script/plan/Code.gs`)를 씁니다.
+관리자 화면에서 저장하거나 시트의 `연간계획` 탭을 직접 고치면 조회 화면에 바로 반영됩니다.
+
+| 파일 | 역할 |
+|---|---|
+| `plan.html` | 조회 화면 (다가오는 일정 D-day, 월별 카드, 이번 달 강조) |
+| `plan-admin.html` | 관리자: 연도·제목·월별 주제/일정/청장년부 계획/담당 수정 |
+| `plan-common.js` | 시트 주소(`PLAN_API`), 연결 전 기본 내용, 입력 형식 해석 |
+| `apps-script/plan/Code.gs` | 연간계획 시트 백엔드 (GET 읽기, POST login/save) |
+| `icons/og-plan.png` | 카톡 미리보기 이미지 (`tools/og/plan-og.html`로 생성) |
+
+칸 입력 형식: 교회 일정은 `1/3 신년감사주일`, 청장년부는 `★동계수련회 (12, 13)` (★ = 강조, 괄호 = 날짜),
+바로 아래 `- 설명` 줄은 위 행사의 설명. 비밀번호는 그 Apps Script의 스크립트 속성 `ADMIN_KEY`.

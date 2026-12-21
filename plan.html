@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>청장년부 연간 계획 - 천안세움교회</title>
+<meta name="description" content="천안세움교회 청장년부 연간 계획 — 월별 교회 주제와 일정, 다가오는 행사를 한눈에">
+<meta name="theme-color" content="#ff5a36">
+<meta property="og:type" content="website">
+<meta property="og:title" content="청장년부 연간 계획 - 천안세움교회">
+<meta property="og:description" content="월별 교회 주제와 일정, 다가오는 청장년부 행사를 한눈에 확인하세요">
+<meta property="og:image" content="https://hyukdani90-ux.github.io/seum-calendar/icons/og-plan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light dark;--bg:#f4f5f9;--card:#fff;--ink:#15171c;--mute:#646a78;--line:#e4e6ee;--main:#ff5a36;--chip:#eef1f8;--hl:#ffe6dd;--hlink:#c2361a;--blue:#1f5fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1013;--card:#1a1c21;--ink:#f1f2f5;--mute:#9da3b0;--line:#2a2d35;--chip:#252832;--hl:#3b2119;--hlink:#ff9b7f;--blue:#7fa3ff}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all;-webkit-text-size-adjust:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.top{background:var(--main);color:#fff;padding:40px 0 30px}
+.church{font-size:14px;font-weight:700;opacity:.9;margin:0 0 6px}
+.top h1{font-size:clamp(32px,7vw,50px);line-height:1.08;margin:0 0 10px;font-weight:850;letter-spacing:-.02em}
+.top p{margin:0;font-size:17px;opacity:.92}
+.up{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:26px}
+.up h2{grid-column:1/-1;margin:0;font-size:15px;font-weight:700;opacity:.95}
+.up div{background:#fff;color:#15171c;border-radius:16px;padding:14px 16px}
+.up b{display:block;font-size:13px;color:#c2361a;font-weight:800}
+.up strong{display:block;font-size:18px;font-weight:800;line-height:1.35;margin:2px 0}
+.up span{font-size:14px;color:#5b606c}
+
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav button{flex:none;min-width:48px;height:44px;border:0;border-radius:22px;background:var(--card);font-weight:700;font-size:15px;cursor:pointer;box-shadow:0 0 0 1px var(--line) inset}
+.nav button.now{background:var(--main);color:#fff;box-shadow:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+
+main{padding:22px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.mo{background:var(--card);border-radius:20px;padding:20px 20px 18px;border:1px solid var(--line);scroll-margin-top:80px}
+.mo.now{border:2px solid var(--main)}
+.mh{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+.mh em{font-style:normal;font-size:30px;font-weight:850;color:var(--main);line-height:1;flex:none}
+.mh h3{margin:0;font-size:19px;font-weight:800;line-height:1.35}
+.tag{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:var(--main);border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:3px}
+.lbl{font-size:13px;font-weight:700;color:var(--mute);margin:14px 0 6px}
+.ch{list-style:none;margin:0;padding:0}
+.ch li{display:flex;gap:10px;padding:3px 0;font-size:15.5px}
+.ch li b{flex:none;min-width:64px;font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums}
+.yo{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--chip);border-radius:10px;padding:6px 11px;font-size:15px;font-weight:600;line-height:1.35}
+.chip.hl{background:var(--hl);color:var(--hlink);font-weight:800}
+.chip small{font-weight:600;opacity:.8;margin-left:4px;font-size:13px}
+.note{display:block;font-size:13px;font-weight:500;opacity:.85;margin-top:2px}
+.own{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:14px;color:var(--mute)}
+.own b{color:var(--ink);font-weight:700}
+.foot{margin-top:22px;font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot a{color:var(--mute)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="church">천안세움교회</p>
+    <h1 id="title">청장년부 연간 계획</h1>
+    <p id="sub"></p>
+    <div class="up" id="up"></div>
+  </div>
+</header>
+<nav class="nav"><div class="wrap" id="nav"></div></nav>
+<main>
+  <div class="wrap">
+    <div class="grid" id="months"></div>
+    <div class="foot"><span id="stamp"></span><a href="plan-admin.html">관리자</a></div>
+  </div>
+</main>
+
+<script src="plan-common.js"></script>
+<script>
+{
+const $ = i => document.getElementById(i), esc = Plan.esc;
+const WD = ['일', '월', '화', '수', '목', '금', '토'];
+const today = () => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); };
+
+function youthDate(m, d, y) {
+  if (!d) return '';
+  if (/^\d{1,2}$/.test(d)) return `${m + 1}/${d} (${WD[new Date(y, m, +d).getDay()]})`;
+  if (/^\d/.test(d)) return `${m + 1}/${d}`;
+  return d;
+}
+
+function render(raw, live) {
+  const y = +raw.year || today().getFullYear();
+  const months = raw.months.map(mo => ({ theme: mo.theme, church: Plan.parseChurch(mo.church), youth: Plan.parseYouth(mo.youth), owner: mo.owner }));
+  const t0 = today(), curM = t0.getFullYear() === y ? t0.getMonth() : -1;
+
+  $('title').textContent = raw.title || `${y} 청장년부 연간 계획`;
+  $('sub').textContent = raw.sub || '';
+
+  const up = [];
+  months.forEach((mo, m) => mo.youth.forEach(it => {
+    if (!it.d || !/^\d/.test(it.d)) return;
+    const dt = new Date(y, m, parseInt(it.d, 10));
+    if (dt >= t0) up.push({ it, m, dt });
+  }));
+  up.sort((a, b) => a.dt - b.dt);
+  $('up').innerHTML = up.length ? '<h2>다가오는 청장년부 일정</h2>' + up.slice(0, 4).map(({ it, m, dt }) => {
+    const dd = Math.round((dt - t0) / 864e5);
+    return `<div><b>${dd === 0 ? '오늘' : 'D-' + dd}</b><strong>${esc(it.t)}</strong><span>${esc(youthDate(m, it.d, y))}</span></div>`;
+  }).join('') : '';
+
+  $('nav').innerHTML = months.map((_, m) => `<button type="button" data-m="${m}" class="${m === curM ? 'now' : ''}">${m + 1}월</button>`).join('');
+
+  $('months').innerHTML = months.map((mo, m) => `
+    <article class="mo${m === curM ? ' now' : ''}" id="mo-${m}">
+      <div class="mh"><em>${m + 1}월</em><h3>${esc(mo.theme)}${m === curM ? '<span class="tag">이번 달</span>' : ''}</h3></div>
+      ${mo.church.length ? `<div class="lbl">교회 주요 일정</div><ul class="ch">${mo.church.map(c => `<li><b>${esc(c.d)}</b><span>${esc(c.t)}</span></li>`).join('')}</ul>` : ''}
+      ${mo.youth.length ? `<div class="lbl">청장년부</div><div class="yo">${mo.youth.map(it => `<span class="chip${it.hl ? ' hl' : ''}">${esc(it.t)}${it.d ? `<small>${esc(youthDate(m, it.d, y))}</small>` : ''}${it.note ? `<span class="note">${esc(it.note)}</span>` : ''}</span>`).join('')}</div>` : ''}
+      ${mo.owner ? `<div class="own">담당 <b>${esc(mo.owner)}</b></div>` : ''}
+    </article>`).join('');
+
+  $('stamp').textContent = live && raw.updatedAt ? `마지막 수정 ${String(raw.updatedAt).slice(0, 10).replace(/-/g, '.')}` : '';
+}
+
+$('nav').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (b) $('mo-' + b.dataset.m).scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+
+render(Plan.cached() || window.PLAN_BASE, false);
+Plan.load().then(d => { if (Plan.valid(d)) render(d, true); }).catch(() => {});
+}
+</script>
+</body>
+</html>
